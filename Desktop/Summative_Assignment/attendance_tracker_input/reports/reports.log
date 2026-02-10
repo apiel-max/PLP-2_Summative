@@ -1,0 +1,3 @@
+--- Attendance Report Run: 2026-02-10 18:55:26.914580 ---
+[2026-02-10 18:55:26.914677] ALERT SENT TO bob@example.com: URGENT: Bob Smith, your attendance is 46.7%. You will fail this class.
+[2026-02-10 18:55:26.915102] ALERT SENT TO charlie@example.com: URGENT: Charlie Davis, your attendance is 26.7%. You will fail this class.
